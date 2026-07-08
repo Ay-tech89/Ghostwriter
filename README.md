@@ -84,7 +84,4 @@ Because Vercel's serverless environment cannot scan your local hard drive, the d
 - `/server`: Local Express server for serving the UI and handling live re-scans.
 - `/api`: Serverless functions for Vercel deployment compatibility.
 
----
 
-## License
-MIT
