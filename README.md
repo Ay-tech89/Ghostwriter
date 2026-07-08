@@ -59,24 +59,6 @@ With a minimalist UI and a focus on clarity, Ghostwriter helps new developers on
 
 ---
 
-## Deployment (Vercel)
-
-Ghostwriter is fully configured to be deployed on [Vercel](https://vercel.com).
-
-Because Vercel's serverless environment cannot scan your local hard drive, the deployment acts as a **Viewer** for pre-scanned data.
-
-### How to deploy:
-
-1. Run a scan locally on the codebase you want to showcase:
-   ```bash
-   npx ghostwriter scan .
-   ```
-2. Make sure the generated `.ghostwriter/analysis.json` file is committed to your repository.
-3. Push your repository to GitHub.
-4. Import the repository in your Vercel Dashboard. Vercel will automatically detect the settings in `vercel.json` and build the frontend. The `api/` serverless functions will serve your pre-scanned `.ghostwriter/analysis.json` data to the UI.
-
----
-
 ## Project Structure
 
 - `/cli`: The core scanning, analysis, and narration engine.
