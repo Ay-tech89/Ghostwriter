@@ -1,0 +1,31 @@
+{
+  "name": "ghostwriter",
+  "version": "1.0.0",
+  "description": "AI-powered Codebase Narrator — generates narrative walkthroughs of your code",
+  "type": "module",
+  "bin": {
+    "ghostwriter": "./cli/index.js"
+  },
+  "scripts": {
+    "scan": "node cli/index.js scan",
+    "serve": "node server/index.js",
+    "dev": "node server/index.js",
+    "start": "node server/index.js",
+    "frontend:dev": "cd frontend && npm run dev",
+    "frontend:build": "cd frontend && npm run build",
+    "build": "npm run frontend:build",
+    "vercel-build": "cd frontend && npm install && npm run build",
+    "postinstall": "cd frontend && npm install"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "glob": "^11.0.0",
+    "open": "^10.1.0",
+    "ora": "^8.1.0"
+  },
+  "keywords": ["codebase", "documentation", "narrative", "ai", "analyzer"],
+  "license": "MIT"
+}
